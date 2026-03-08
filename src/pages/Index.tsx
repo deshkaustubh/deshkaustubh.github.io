@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import { Phone, Mail, Linkedin, Github, ExternalLink, MapPin, Calendar, Moon, Sun, Download, Printer } from "lucide-react";
-import { Separator } from "@/components/ui/separator";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
@@ -29,6 +28,8 @@ const SectionTitle = ({ children }: { children: React.ReactNode }) => (
     {children}
   </h2>
 );
+
+const ResumeDivider = () => <hr className="resume-divider" />;
 
 const ExperienceItem = ({
   title,
@@ -105,7 +106,7 @@ const ProjectItem = ({
             href={link}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 text-primary hover:underline"
+            className="resume-link text-primary"
           >
             {linkLabel || "Link"} <ExternalLink size={12} />
           </a>
@@ -186,44 +187,47 @@ const Index = () => {
           itemScope
           itemType="https://schema.org/Person"
         >
+          {/* A4 page-break indicator (screen only) */}
+          <div className="a4-page-marker print:hidden" aria-hidden="true" />
+
           {/* Header */}
           <AnimatedSection delay={100}>
             <header className="text-center mb-5">
               <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground mb-1" itemProp="name">
                 Kaustubh Deshpande
               </h1>
-              <p className="text-base text-muted-foreground mb-3" style={{ fontFamily: "'Crimson Pro', serif" }} itemProp="jobTitle">
+              <p className="text-base text-muted-foreground mb-3" style={{ fontFamily: "'Crimson Pro', serif", fontStyle: "italic" }} itemProp="jobTitle">
                 B.Tech Student — Kotlin Multiplatform &amp; Android Development
               </p>
               <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-sm text-card-foreground">
-                <a href="tel:+917010519948" className="inline-flex items-center gap-1.5 hover:text-primary transition-colors">
+                <a href="tel:+917010519948" className="resume-link">
                   <Phone size={13} /> +91-7010519948
                 </a>
-                <a href="mailto:contact.deshkaustubh@gmail.com" className="inline-flex items-center gap-1.5 hover:text-primary transition-colors">
+                <a href="mailto:contact.deshkaustubh@gmail.com" className="resume-link">
                   <Mail size={13} /> contact.deshkaustubh@gmail.com
                 </a>
-                <a href="https://linkedin.com/in/deshkaustubh" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 hover:text-primary transition-colors">
+                <a href="https://linkedin.com/in/deshkaustubh" target="_blank" rel="noopener noreferrer" className="resume-link">
                   <Linkedin size={13} /> deshkaustubh
                 </a>
-                <a href="https://github.com/deshkaustubh" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 hover:text-primary transition-colors">
+                <a href="https://github.com/deshkaustubh" target="_blank" rel="noopener noreferrer" className="resume-link">
                   <Github size={13} /> deshkaustubh
                 </a>
               </div>
             </header>
           </AnimatedSection>
 
-          <Separator className="mb-5" />
+          <ResumeDivider />
 
           <AnimatedSection delay={200}>
             <section className="mb-5">
               <SectionTitle>Summary</SectionTitle>
-              <p className="text-sm leading-relaxed text-card-foreground">
+              <p className="text-sm leading-relaxed text-card-foreground" style={{ textAlign: "justify", hyphens: "auto" }}>
                 Android developer with hands-on experience in Kotlin, Jetpack Compose, and UI/UX design. Published app on the Google Play Store with active users. Contributor to the Kotlin ecosystem through mentorship and open-source libraries, including merged PRs for version upgrades and Calf KMP contributions.
               </p>
             </section>
           </AnimatedSection>
 
-          <Separator className="mb-5" />
+          <ResumeDivider />
 
           <AnimatedSection delay={300}>
             <section className="mb-5">
@@ -239,7 +243,7 @@ const Index = () => {
                     <span className="text-sm font-semibold text-foreground min-w-[160px]">{group.label}:</span>
                     <div className="flex flex-wrap gap-1.5">
                       {group.items.map((item) => (
-                        <Badge key={item} variant="secondary" className="text-xs font-normal px-2.5 py-0.5 rounded-sm">
+                        <Badge key={item} variant="secondary" className="resume-badge text-xs font-normal px-2.5 py-0.5 rounded-sm">
                           {item}
                         </Badge>
                       ))}
@@ -250,7 +254,7 @@ const Index = () => {
             </section>
           </AnimatedSection>
 
-          <Separator className="mb-5" />
+          <ResumeDivider />
 
           <AnimatedSection delay={400}>
             <section className="mb-5">
@@ -280,7 +284,7 @@ const Index = () => {
             </section>
           </AnimatedSection>
 
-          <Separator className="mb-5" />
+          <ResumeDivider />
 
           <AnimatedSection delay={500}>
             <section className="mb-5">
@@ -324,7 +328,7 @@ const Index = () => {
             </section>
           </AnimatedSection>
 
-          <Separator className="mb-5" />
+          <ResumeDivider />
 
           <AnimatedSection delay={600}>
             <section>
