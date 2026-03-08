@@ -130,7 +130,30 @@ const Index = () => {
     localStorage.setItem("theme", dark ? "dark" : "light");
   }, [dark]);
 
-  return (
+  // Keyboard shortcuts: Ctrl+P print, Ctrl+D download, Ctrl+T toggle theme
+  const handleKeyDown = useCallback((e: KeyboardEvent) => {
+    if ((e.ctrlKey || e.metaKey) && e.key === "p") {
+      e.preventDefault();
+      window.print();
+    }
+    if ((e.ctrlKey || e.metaKey) && e.key === "d") {
+      e.preventDefault();
+      const a = document.createElement("a");
+      a.href = "/Kaustubh_Deshpande.pdf";
+      a.download = "Kaustubh_Deshpande.pdf";
+      a.click();
+    }
+    if ((e.ctrlKey || e.metaKey) && e.key === "t" && !e.shiftKey) {
+      e.preventDefault();
+      setDark(d => !d);
+    }
+  }, []);
+
+  useEffect(() => {
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [handleKeyDown]);
+
     <main className="min-h-screen bg-background flex items-start justify-center py-8 px-4 sm:py-12 md:py-16 relative transition-colors duration-300" role="main">
       <div className="animated-dot-bg print:hidden" aria-hidden="true" />
       {/* Floating action buttons */}
