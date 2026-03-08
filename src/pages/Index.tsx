@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, useCallback } from "react";
 import { Phone, Mail, Linkedin, Github, ExternalLink, MapPin, Calendar, Moon, Sun, Download, Printer } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -129,6 +129,30 @@ const Index = () => {
     document.documentElement.classList.toggle("dark", dark);
     localStorage.setItem("theme", dark ? "dark" : "light");
   }, [dark]);
+
+  // Keyboard shortcuts: Ctrl+P print, Ctrl+D download, Ctrl+T toggle theme
+  const handleKeyDown = useCallback((e: KeyboardEvent) => {
+    if ((e.ctrlKey || e.metaKey) && e.key === "p") {
+      e.preventDefault();
+      window.print();
+    }
+    if ((e.ctrlKey || e.metaKey) && e.key === "d") {
+      e.preventDefault();
+      const a = document.createElement("a");
+      a.href = "/Kaustubh_Deshpande.pdf";
+      a.download = "Kaustubh_Deshpande.pdf";
+      a.click();
+    }
+    if ((e.ctrlKey || e.metaKey) && e.key === "t" && !e.shiftKey) {
+      e.preventDefault();
+      setDark(d => !d);
+    }
+  }, []);
+
+  useEffect(() => {
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [handleKeyDown]);
 
   return (
     <main className="min-h-screen bg-background flex items-start justify-center py-8 px-4 sm:py-12 md:py-16 relative transition-colors duration-300" role="main">
