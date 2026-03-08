@@ -176,12 +176,14 @@ const Index = () => {
           </TooltipTrigger>
           <TooltipContent>Print resume</TooltipContent>
         </Tooltip>
-      </div>
+      </nav>
 
       <AnimatedSection delay={0}>
-        <div
+        <article
           className="resume-paper w-full max-w-[800px] bg-card text-card-foreground rounded-sm px-8 py-8 sm:px-12 sm:py-10 md:px-14 md:py-12 transition-colors duration-300"
           style={{ boxShadow: "var(--resume-shadow)" }}
+          itemScope
+          itemType="https://schema.org/Person"
         >
           {/* Header */}
           <AnimatedSection delay={100}>
