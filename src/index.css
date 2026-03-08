@@ -105,6 +105,11 @@
   }
 }
 
+@page {
+  margin: 0.4in;
+  size: A4;
+}
+
 @media print {
   body {
     background: white !important;
@@ -122,12 +127,5 @@
     padding: 0.5in !important;
     max-width: 100% !important;
     border-radius: 0 !important;
-  }
-
-  @page {
-    margin: 0.4in;
-    size: A4;
-  }
-}
   }
 }
