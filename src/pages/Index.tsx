@@ -154,6 +154,7 @@ const Index = () => {
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, [handleKeyDown]);
 
+  return (
     <main className="min-h-screen bg-background flex items-start justify-center py-8 px-4 sm:py-12 md:py-16 relative transition-colors duration-300" role="main">
       <div className="animated-dot-bg print:hidden" aria-hidden="true" />
       {/* Floating action buttons */}
