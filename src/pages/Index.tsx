@@ -187,8 +187,6 @@ const Index = () => {
           itemScope
           itemType="https://schema.org/Person"
         >
-          {/* A4 page-break indicator (screen only) */}
-          <div className="a4-page-marker print:hidden" aria-hidden="true" />
 
           {/* Header */}
           <AnimatedSection delay={100}>
