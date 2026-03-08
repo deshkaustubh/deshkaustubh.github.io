@@ -188,10 +188,10 @@ const Index = () => {
           {/* Header */}
           <AnimatedSection delay={100}>
             <header className="text-center mb-5">
-              <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground mb-1">
+              <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground mb-1" itemProp="name">
                 Kaustubh Deshpande
               </h1>
-              <p className="text-base text-muted-foreground mb-3" style={{ fontFamily: "'Crimson Pro', serif" }}>
+              <p className="text-base text-muted-foreground mb-3" style={{ fontFamily: "'Crimson Pro', serif" }} itemProp="jobTitle">
                 B.Tech Student — Kotlin Multiplatform &amp; Android Development
               </p>
               <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-sm text-card-foreground">
