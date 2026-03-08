@@ -130,9 +130,9 @@ const Index = () => {
   }, [dark]);
 
   return (
-    <div className="min-h-screen bg-background flex items-start justify-center py-8 px-4 sm:py-12 md:py-16 relative transition-colors duration-300">
+    <main className="min-h-screen bg-background flex items-start justify-center py-8 px-4 sm:py-12 md:py-16 relative transition-colors duration-300" role="main">
       {/* Floating action buttons */}
-      <div className="fixed top-4 right-4 z-50 flex gap-2 print:hidden">
+      <nav className="fixed top-4 right-4 z-50 flex gap-2 print:hidden" aria-label="Page actions">
         <Tooltip>
           <TooltipTrigger asChild>
             <Button
@@ -176,20 +176,22 @@ const Index = () => {
           </TooltipTrigger>
           <TooltipContent>Print resume</TooltipContent>
         </Tooltip>
-      </div>
+      </nav>
 
       <AnimatedSection delay={0}>
-        <div
+        <article
           className="resume-paper w-full max-w-[800px] bg-card text-card-foreground rounded-sm px-8 py-8 sm:px-12 sm:py-10 md:px-14 md:py-12 transition-colors duration-300"
           style={{ boxShadow: "var(--resume-shadow)" }}
+          itemScope
+          itemType="https://schema.org/Person"
         >
           {/* Header */}
           <AnimatedSection delay={100}>
             <header className="text-center mb-5">
-              <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground mb-1">
+              <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground mb-1" itemProp="name">
                 Kaustubh Deshpande
               </h1>
-              <p className="text-base text-muted-foreground mb-3" style={{ fontFamily: "'Crimson Pro', serif" }}>
+              <p className="text-base text-muted-foreground mb-3" style={{ fontFamily: "'Crimson Pro', serif" }} itemProp="jobTitle">
                 B.Tech Student — Kotlin Multiplatform &amp; Android Development
               </p>
               <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-sm text-card-foreground">
@@ -339,9 +341,9 @@ const Index = () => {
               <p className="text-sm text-card-foreground mt-0.5">CGPA: <span className="font-semibold">9.13 / 10</span></p>
             </section>
           </AnimatedSection>
-        </div>
+        </article>
       </AnimatedSection>
-    </div>
+    </main>
   );
 };
 
