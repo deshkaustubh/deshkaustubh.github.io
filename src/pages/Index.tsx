@@ -341,9 +341,9 @@ const Index = () => {
               <p className="text-sm text-card-foreground mt-0.5">CGPA: <span className="font-semibold">9.13 / 10</span></p>
             </section>
           </AnimatedSection>
-        </div>
+        </article>
       </AnimatedSection>
-    </div>
+    </main>
   );
 };
 
