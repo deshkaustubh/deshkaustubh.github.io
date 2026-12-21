@@ -365,7 +365,7 @@ const Index = () => {
                 </span>
               </div>
               <p className="text-sm text-muted-foreground italic">Thakur College of Engineering and Technology, Mumbai</p>
-              <p className="text-sm text-card-foreground mt-0.5">CGPA: <span className="font-semibold">9.13 / 10</span></p>
+              <p className="text-sm text-card-foreground mt-0.5">CGPA: <span className="font-semibold">9.25 / 10</span></p>
             </section>
           </AnimatedSection>
         </article>

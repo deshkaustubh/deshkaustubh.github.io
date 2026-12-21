@@ -1,73 +1,37 @@
-# Welcome to your Lovable project
+# Kaustubh Deshpande
 
-## Project info
+B.Tech student in Internet of Things (IoT) focused on Android development with Kotlin, Jetpack Compose, and Kotlin Multiplatform. Interested in building polished mobile experiences and contributing to open-source projects.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## About Me
 
-## How can I edit this code?
+I study at Thakur College of Engineering and Technology in Mumbai. My work includes Android app development, UI design, and contributions to the Kotlin ecosystem.
 
-There are several ways of editing your application.
+- **Education:** B.Tech in Internet of Things (IoT), Aug 2023 – Aug 2027
+- **CGPA:** 9.25 / 10
+- **Focus areas:** Kotlin, Jetpack Compose, Android, Kotlin Multiplatform, and Material 3
 
-**Use Lovable**
+## Projects
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+### College Companion
 
-Changes made via Lovable will be committed automatically to this repo.
+**Kotlin · Jetpack Compose · Material 3**
 
-**Use your preferred IDE**
+- Published on Google Play with 100+ active users.
+- Built 13 screens with responsive layouts and customization options.
+- Redesigned screens, fixed 15+ bugs, and improved theme consistency.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### HRMS Application
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+**Kotlin · Jetpack Compose · Material 3**
 
-Follow these steps:
+- Built a front end with more than 10 screens using clean architecture principles.
+- Applied Material 3 design consistently across the app.
+- Followed Play Store publishing guidelines while building a maintainable codebase.
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+### QuotesKMP
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+**Kotlin Multiplatform · Compose**
 
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+- Developed a cross-platform quotes app.
+- Participated in the KotlinConf KMP Contest 2026.
+- Built reusable modules and optimized the Gradle configuration.
