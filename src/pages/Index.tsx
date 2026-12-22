@@ -117,6 +117,7 @@ const ProjectItem = ({
 );
 
 const Index = () => {
+  const pdfHref = `${import.meta.env.BASE_URL}Kaustubh_Deshpande.pdf`;
   const [dark, setDark] = useState(() => {
     if (typeof window !== "undefined") {
       return localStorage.getItem("theme") === "dark" ||
@@ -139,7 +140,7 @@ const Index = () => {
     if ((e.ctrlKey || e.metaKey) && e.key === "d") {
       e.preventDefault();
       const a = document.createElement("a");
-      a.href = "/Kaustubh_Deshpande.pdf";
+      a.href = pdfHref;
       a.download = "Kaustubh_Deshpande.pdf";
       a.click();
     }
@@ -147,7 +148,7 @@ const Index = () => {
       e.preventDefault();
       setDark(d => !d);
     }
-  }, []);
+  }, [pdfHref]);
 
   useEffect(() => {
     window.addEventListener("keydown", handleKeyDown);
@@ -181,7 +182,7 @@ const Index = () => {
               className="rounded-full bg-card/80 backdrop-blur-sm shadow-md border-border hover:bg-accent"
               asChild
             >
-              <a href="/Kaustubh_Deshpande.pdf" download>
+              <a href={pdfHref} download>
                 <Download size={16} />
               </a>
             </Button>
